@@ -1,0 +1,90 @@
+ body{
+   background-color: #f6f7f9; 
+ }
+ .carte{
+    border: 1px solid  transparent;
+    border-radius: 20px;
+    margin-left: 300px;
+    margin-right: 300px;
+    text-align: center;
+    margin-bottom: 50px;
+    background-color: white;
+    transition: transform 0,4s ease,box-shadow 0,4s ease;
+    cursor: pointer; 
+ }
+ .carte:hover{
+    transform: translateY(-3px) ;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+ }
+ .carte img{
+    width: 140px;
+    border-radius: 50%;
+    margin-top: 20px;
+ }
+ .carte nav{
+    display: flex;
+    gap: 30px;
+    justify-content: space-between;
+    margin-top: 20px;
+        margin-left: 200px;
+        margin-right: 200px;
+        margin-bottom:20px;
+        
+ }
+ .carte nav a{
+    text-decoration: none;
+    color: black;  
+ }
+ .role1 li{
+   line-height: 2;
+ }
+ .carte nav a:hover{
+    color: blue;
+ }
+ #aboute h2{
+    text-align: left;
+  margin-left: 50px;
+ }
+ #aboute p{
+   font-size: 20px;
+   padding:10px;
+   line-height: 2;
+
+ }
+ .item {
+    text-align: left;
+    margin-left: 50px;
+ }
+ .tags{
+    text-align: left;
+    margin-left: 50px;
+    margin-bottom: 20px;
+ }
+ .tag{
+    
+   
+    border: 1px solid rgb(126, 125, 125);
+    padding: 5px 10px;
+    margin: 5px;
+    border-radius: 5px;
+    font-size: 14px;
+ }
+ .item{
+    text-align: left;
+    margin-left: 50px;
+    margin-bottom: 20px;
+ }
+ .links {
+    text-align: left;
+ }
+ .links a {
+    text-decoration: none;
+ }
+ .links a:hover {
+    color: blue;
+ }
+ footer{
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 20px;
+ }

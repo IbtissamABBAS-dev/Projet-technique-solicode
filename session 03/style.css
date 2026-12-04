@@ -1,0 +1,121 @@
+/* 1. Les couleurs (variables) : change-les ici pour changer tout le site */
+:root {
+  --bg: #f6f7f9;      /* fond de la page */
+  --card: #ffffff;    /* fond des cartes */
+  --ink: #1c2130;     /* texte principal */
+  --mute: #5d6577;    /* texte secondaire */
+  --line: #e6e8ee;    /* traits de séparation */
+  --acc: #2b5fd9;     /* couleur d'accent (liens) */
+  --accbg: #eaf0fd;   /* fond de l'étiquette en accent */
+}
+
+/* 2. Mode sombre automatique (selon le téléphone) */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #12141a;
+    --card: #1a1d26;
+    --ink: #eceef4;
+    --mute: #9aa2b5;
+    --line: #2a2e3a;
+    --acc: #8aa9ff;
+    --accbg: #232a42;
+  }
+}
+
+/* 3. Base */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 16px/1.6 Inter, system-ui, sans-serif;
+}
+
+/* 4. Barre du haut */
+.top {
+  position: sticky;
+  top: 0;
+  padding: 14px 20px;
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
+}
+.top b { font: 500 20px Newsreader, Georgia, serif; }
+
+/* 5. Contenu centré, largeur max */
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 20px 16px 40px;
+}
+
+/* 6. Les cartes */
+.carte {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 20px;
+}
+
+/* 7. Carte profil */
+.id { text-align: center; }
+.id img {
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;       /* cercle */
+  object-fit: cover;
+  background: var(--accbg);
+}
+.id h1 {
+  font: 500 30px/1.2 Newsreader, Georgia, serif;
+  margin: 14px 0 4px;
+}
+.role { color: var(--mute); margin: 0; }
+.facts {
+  list-style: none;
+  padding: 16px 0;
+  margin: 18px 0 0;
+  border-top: 1px solid var(--line);
+  text-align: left;
+  color: var(--mute);
+}
+
+/* 8. Menu : flexbox qui passe à la ligne */
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 18px;
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+}
+nav a { color: var(--mute); text-decoration: none; padding: 6px 0; }
+nav a:hover { color: var(--acc); }
+
+/* 9. Titres et textes */
+h2 { font: 500 26px/1.25 Newsreader, Georgia, serif; margin: 0 0 16px; }
+.lead { font: 400 20px/1.55 Newsreader, Georgia, serif; margin: 0; }
+
+/* 10. Éléments de liste (expérience, formation, projets) */
+.item { padding: 16px 0; border-top: 1px solid var(--line); }
+.item:first-of-type { border-top: 0; padding-top: 0; }
+.item h3 { font: 500 19px/1.35 Newsreader, Georgia, serif; margin: 0; }
+.when { color: var(--mute); font-size: 14px; margin: 2px 0; }
+.where { font: italic 400 16px Newsreader, Georgia, serif; color: var(--mute); margin: 0; }
+.d { color: var(--mute); margin: 8px 0 0; }
+.item a { color: var(--acc); text-decoration: none; }
+
+/* 11. Étiquettes (compétences, technologies) */
+.tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.tag {
+  font-size: 13px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 2px 10px;
+  color: var(--mute);
+}
+.tag.k { background: var(--accbg); color: var(--acc); border-color: transparent; }
+
+/* 12. Pied de page */
+footer { text-align: center; color: var(--mute); font-size: 14px; padding-bottom: 32px; }

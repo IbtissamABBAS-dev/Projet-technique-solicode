@@ -1,0 +1,13 @@
+[
+    {
+        "titre": "SKINMATCH",
+        "annee": "2026",
+        "description": "SkinMatch est une application qui aide les utilisateurs à trouver les produits de soin adaptés à leur type de peau et à leurs besoins.",
+        "technologies": [
+            "HTML",
+            "CSS",
+            "JavaScript"
+        ],
+        "lien": "https://github.com/IbtissamABBAS-dev"
+    }
+]
